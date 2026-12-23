@@ -1,0 +1,15 @@
+# Local credentials
+.env
+
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local transcript, downloaded audio, and vector database
+.ytrag/
+
+# Editor and OS noise
+.DS_Store
+.vscode/
+.idea/
